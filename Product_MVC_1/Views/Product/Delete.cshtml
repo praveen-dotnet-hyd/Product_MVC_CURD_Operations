@@ -1,0 +1,11 @@
+﻿@model Product
+<h1>Delete Product</h1>
+<h2>are u sure u want to delete the product @Model.Name</h2>
+
+<form asp-action="DeleteConfirmed" method="post">
+
+    <input type="hidden" asp-for="Id" />
+    <input type="submit" value="yes delete " />
+</form>
+
+<a asp-action="Index">Cancel</a>
